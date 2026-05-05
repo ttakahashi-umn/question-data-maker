@@ -12,9 +12,11 @@ dist/
 
 # SQLite & runtime data
 backend/data/*
-!backend/data/seeds/
 !backend/data/assessment-cbt_subject_template.xlsx
 *.db
+
+# Source SQL (provided externally, not stored in repo)
+*.sql
 
 # Env & local
 .env
