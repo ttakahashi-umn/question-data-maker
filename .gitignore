@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# SQLite & runtime data
+backend/data/*
+!backend/data/seeds/
+!backend/data/assessment-cbt_subject_template.xlsx
+*.db
+
+# Env & local
+.env
+.env.local
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# MCP / agent local state
+.serena/
+.claude/
